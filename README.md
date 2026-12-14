@@ -2,10 +2,13 @@
 
 Kumpulan project latihan dan sertifikat dari pembelajaran di [MySkill](https://myskill.id/) (Learning Path **Website & Apps Development** dan **Short Class**).
 
+**Live Preview (GitHub Pages):** https://spaceman586.github.io/myskill-projects/
+
 ## Struktur Repository
 
 ```text
 .
+├── index.html               # Halaman landing GitHub Pages
 ├── projects/
 │   ├── css-practice/        # Halaman profil/portofolio dengan HTML & CSS
 │   └── todo-list/           # Aplikasi Weekly To-Do List (HTML, CSS, JavaScript)
@@ -20,10 +23,10 @@ Kumpulan project latihan dan sertifikat dari pembelajaran di [MySkill](https://m
 
 ## Daftar Project
 
-| Project | Teknologi | Deskripsi | Folder |
-| :--- | :--- | :--- | :--- |
-| **CSS Practice (Profile Page)** | HTML, CSS | Halaman profil dan portofolio statis berisi About Me, Professional Skill bar, dan Work Experience. | [`projects/css-practice/`](./projects/css-practice/) |
-| **To-Do List** | HTML, CSS, JavaScript | Aplikasi daftar tugas mingguan (Monday–Sunday) dengan fitur tambah tugas, tandai selesai (double-click), hapus yang selesai, kosongkan daftar, dan simpan daftar. | [`projects/todo-list/`](./projects/todo-list/) |
+| Project | Teknologi | Deskripsi | Live Preview | Source |
+| :--- | :--- | :--- | :--- | :--- |
+| **CSS Practice (Profile Page)** | HTML, CSS | Halaman profil dan portofolio statis berisi About Me, Professional Skill bar, dan Work Experience. | [Live Demo](https://spaceman586.github.io/myskill-projects/projects/css-practice/) | [`projects/css-practice/`](./projects/css-practice/) |
+| **To-Do List** | HTML, CSS, JavaScript | Aplikasi daftar tugas mingguan (Monday–Sunday) dengan fitur tambah tugas, tandai selesai (double-click), hapus yang selesai, kosongkan daftar, dan simpan daftar. | [Live Demo](https://spaceman586.github.io/myskill-projects/projects/todo-list/) | [`projects/todo-list/`](./projects/todo-list/) |
 
 ## Kumpulan Sertifikat MySkill
 
